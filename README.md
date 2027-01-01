@@ -13,7 +13,7 @@ Pins, wiring, flashing and radio format are in [NOTES.md](NOTES.md).
 
 ## Credits
 
-- **[andrei-tatar/imagotag-hack](https://github.com/andrei-tatar/imagotag-hack)**: CC2510 tag firmware. Its pin map and display startup sequence are the basis for ours, and the `firmware.ihx.txt` we started from appears to be built from it. The photos `debug_port.png` and `testpads.webp` come from that project too. I found no license file in the repository.
+- **[andrei-tatar/imagotag-hack](https://github.com/andrei-tatar/imagotag-hack)**: CC2510 tag firmware. Its pin map and display startup sequence are the basis for ours, and the `firmware.ihx.txt` we started from appears to be built from it. The photos `debug_port.png` and `testpads.webp` come from the imagotag-hack repositories. I found no license file in the repository.
 - **[ESP32-CC-Tool-Pro](https://github.com/shabby2333/ESP32-CC-Tool-Pro)** (shabby2333): used to flash the tag, here with an added ESP32-C6 build. It is a fork of `z9m/ESP32-CC-Tool-Pro`, based on [atc1441](https://github.com/atc1441/ESP_CC_Flasher)'s work. GPL-3.0.
 - **[zsdr](https://github.com/cyber-murmel/zsdr)** (cyber-murmel): Zephyr software defined radio for the ESP32, used by the sender to transmit. It builds on [ESPARGOS ESP-SDR](https://github.com/ESPARGOS/esp-sdr). GPL-3.0-or-later.
 
