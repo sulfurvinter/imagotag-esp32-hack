@@ -1,0 +1,13 @@
+/* 2027-01-01 14:52 - Claude: created; 4 MB flash, 2 MB quad PSRAM, console on the USB port */
+/ {
+	chosen {
+		zephyr,console = &usb_serial;
+		zephyr,shell-uart = &usb_serial;
+	};
+};
+&usb_serial { status = "okay"; };
+&psram0 { size = <DT_SIZE_M(2)>; };
+/* replace the board's 8 MB layout with the 4 MB one */
+/delete-node/ &{/soc/flash-controller@60002000/flash@0/partitions};
+#include <espressif/partitions_0x0_amp_4M.dtsi>
+&flash0 { reg = <0x0 DT_SIZE_M(4)>; ranges = <0x0 0x0 DT_SIZE_M(4)>; };

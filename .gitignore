@@ -1,0 +1,3 @@
+# 2027-01-01 15:22 - Claude: keep the original firmware and its disassembly out of the repository
+firmware.ihx.txt
+firmware_disasm.asm
